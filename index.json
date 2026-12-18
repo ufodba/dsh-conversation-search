@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ufodba DSH plugins",
+    "zh": "ufodba DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness published by ufodba.",
+    "zh": "ufodba 发布的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "@ufodba/dsh-conversation-search",
+      "title": {
+        "en": "Conversation search",
+        "zh": "对话搜索"
+      },
+      "description": {
+        "en": "Search human and assistant messages in the current conversation with Ctrl+F, then click a result to load history, scroll to the message, and highlight matches.",
+        "zh": "在对话内按 Ctrl+F 搜索当前会话中的用户与助手消息，点击结果可加载历史、滚动到对话中的实际消息位置并高亮匹配文本。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNNyA5LjVDNyA3LjU2NyA4LjU2NyA2IDEwLjUgNkgyMS41QzIzLjQzMyA2IDI1IDcuNTY3IDI1IDkuNVYxNi41QzI1IDE4LjQzMyAyMy40MzMgMjAgMjEuNSAyMEgxNC4yTDkuNCAyMy42TDEwLjEgMjBIMTAuNUM4LjU2NyAyMCA3IDE4LjQzMyA3IDE2LjVWOS41WiIgc3Ryb2tlPSIjNzY4NkEzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTEuNSAxMC41SDIwLjVNMTEuNSAxNC41SDE3LjUiIHN0cm9rZT0iIzc2ODZBMyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjI1LjUiIGN5PSIyMy41IiByPSI1LjIiIHN0cm9rZT0iIzJGN0NGNiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNMjkuNCAyNy40TDMyIDMwIiBzdHJva2U9IiMyRjdDRjYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "ufodba",
+      "homepage": "https://github.com/ufodba/dsh-conversation-search#readme",
+      "repository": {
+        "url": "https://github.com/ufodba/dsh-conversation-search"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek",
+          "dsh",
+          "plugin",
+          "conversation",
+          "search",
+          "dsh-plugin"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797577152,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ufodba/dsh-conversation-search",
+            "commit": "dee70d5284656796b61d261890bcc975bd7e2d87"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
