@@ -1,0 +1,6 @@
+# The conversation-search bundle: a Host row that searches one Session's
+# complete log through the sessionQuery service, and a Client row that adds
+# the header search action and its locate/highlight panel.
+- insert:
+    - id: conversation-search
+      name: '@ufodba/dsh-conversation-search'

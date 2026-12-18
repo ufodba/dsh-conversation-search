@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation search",
+    "description": "Press Ctrl+F (Cmd+F on macOS) inside a conversation, or click the magnifier in the conversation header, to search human and assistant messages in the current session. Click a result or use Enter / Shift+Enter to load earlier history, reveal folded content, scroll to the actual message in the transcript, and highlight matching text. Supports IME input, load-more paging, error retry, and refresh. Only visible user and assistant text is searched; injected context, reasoning, tool-call arguments, and tool results are excluded.",
+    "detail": "docs/DETAIL.md"
+  }
+}
